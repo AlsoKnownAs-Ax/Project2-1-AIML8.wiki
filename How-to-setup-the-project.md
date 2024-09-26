@@ -1,5 +1,5 @@
 # Step 1
-* Clone the forked repository to your disk
+Clone the forked repository to your disk
 
 # Step 2
 Open Unity Hub
